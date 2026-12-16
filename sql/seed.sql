@@ -1,0 +1,14 @@
+INSERT INTO routes VALUES ('RT-01', 'Mombasa Port', 'Nairobi ICD', 485, 9.5);
+INSERT INTO routes VALUES ('RT-02', 'Nairobi ICD', 'Nakuru Depot', 160, 3.5);
+INSERT INTO routes VALUES ('RT-03', 'Nakuru Depot', 'Eldoret Hub', 155, 3.2);
+INSERT INTO routes VALUES ('RT-04', 'Eldoret Hub', 'Kisumu Port', 120, 2.5);
+INSERT INTO vehicles VALUES ('VH-01', 'KDG 412A', 'Heavy Trailer', 28.0, 48000);
+INSERT INTO vehicles VALUES ('VH-02', 'KDJ 809M', 'Box Truck', 10.0, 18000);
+INSERT INTO vehicles VALUES ('VH-03', 'KDM 115T', 'Refrigerated Van', 7.5, 16500);
+INSERT INTO vehicles VALUES ('VH-04', 'KDN 630P', 'Heavy Trailer', 30.0, 50000);
+INSERT INTO trips VALUES ('TRP-101', '2026-12-12', 'RT-01', 'VH-01', 26.5, 145000, 51200, 8500, 10.8);
+INSERT INTO trips VALUES ('TRP-102', '2026-12-13', 'RT-02', 'VH-02', 9.2, 52000, 16800, 2500, 3.4);
+INSERT INTO trips VALUES ('TRP-103', '2026-12-14', 'RT-03', 'VH-03', 6.8, 48000, 17900, 3200, 3.9);
+INSERT INTO trips VALUES ('TRP-104', '2026-12-15', 'RT-01', 'VH-04', 29.0, 158000, 49500, 7800, 9.2);
+INSERT INTO trips VALUES ('TRP-105', '2026-12-15', 'RT-04', 'VH-02', 8.5, 41000, 14200, 1900, 2.4);
+INSERT INTO trips VALUES ('TRP-106', '2026-12-16', 'RT-02', 'VH-03', 7.0, 46000, 16100, 2100, 3.6);

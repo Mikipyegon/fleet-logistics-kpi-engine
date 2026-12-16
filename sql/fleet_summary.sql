@@ -1,0 +1,1 @@
+SELECT v.fleet_type, COUNT(t.trip_id) AS trips, ROUND(AVG(100.0 * t.cargo_tons / v.capacity_tons), 1) AS avg_load_pct, SUM(t.freight_revenue_kes - t.fuel_cost_kes - t.toll_maintenance_kes) AS total_net_kes FROM trips t JOIN vehicles v ON t.vehicle_id = v.vehicle_id GROUP BY v.fleet_type ORDER BY total_net_kes DESC;
