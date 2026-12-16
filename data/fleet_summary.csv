@@ -1,0 +1,4 @@
+fleet_type,trips,avg_load_pct,total_net_kes
+Heavy Trailer,2,95.7,186000.0
+Box Truck,2,88.5,57600.0
+Refrigerated Van,2,92.0,54700.0
